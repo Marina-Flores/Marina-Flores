@@ -1,26 +1,30 @@
-### Hello, I'm Marina Leticia 👋🏻
+# Hey, I'm Marina 👋🏻
 
-- 🏡 I live in Garanhuns - PE
-- 👩🏻‍🎓 I'm studying Systems Analysis and Development at IFPE
-- 💻 I've been learning more about back-end development
-- 👩🏻‍💻 Currently focused on C# / .NET.
+💻 **Software Engineer | Backend Developer**
 
- ### Languages and Tools
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/csharp/csharp-original.svg">
-   <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/dotnetcore/dotnetcore-original.svg">
- <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
+I'm a backend developer passionate about building reliable, maintainable, and scalable software.
 
+Currently working with **Go (Golang)**, focusing on backend development, software architecture, clean code, and building reliable systems.
 
-</div>
- 
-### Connect with me 📲
+### 🛠️ Tech Stack
+
+**Languages:** Go · C# · Java · JavaScript · SQL
+
+**Backend:** Go · .NET · Spring Boot · REST APIs
+
+**Tools:** Docker · Git · CI/CD · Linux
+
+**Architecture:** Clean Architecture · Hexagonal Architecture · Design Patterns
+
+### 📚 Currently learning
+
+Go · Software Architecture · Distributed Systems · Linux · Docker · Cloud
+
+### 📫 Connect with me
+
+Feel free to explore my repositories and connect with me!
 
  <div>
-  <a href="https://instagram.com/marinatflores" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
   <a href = "mailto:marinalbthompsonf@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/marinathompsonflores" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
